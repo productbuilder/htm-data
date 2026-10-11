@@ -1,0 +1,26 @@
+{
+  "@context": "https://opencollections.org/schema/source/2.0/context.jsonld",
+  "@id": "https://htm-data.example/id/sources/collectie-hilversum",
+  "@type": "DataCatalog",
+  "name": "Collectie Hilversum",
+  "hasPart": [
+    {
+      "@id": "https://htm-data.example/id/collections/collectie-hilversum/prenten",
+      "@type": "Collection",
+      "name": "Collectie Hilversum",
+      "url": "./prenten/collection.json"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "legacy.sourceMetadata",
+      "value": "{\"id\": \"\", \"organizationName\": \"Collectie Hilversum\", \"placeName\": \"Hilversum\", \"countryName\": \"The Netherlands\", \"countryCode\": \"NL\", \"title\": \"Collectie Hilversum\"}"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "legacy.collectionReference",
+      "value": "[{\"id\": \"Prenten\", \"manifest\": \"prenten/collection.json\"}]"
+    }
+  ]
+}

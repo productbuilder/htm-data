@@ -1,0 +1,72 @@
+{
+  "status": "PASS",
+  "method": "Real v2 loadCollectionSet with filesystem-backed HTTP response adapter; no server, remote requests, legacy parser or application configuration changes",
+  "documents": [
+    {
+      "file": "collectie-hilversum/prenten/collection.json",
+      "members": 742,
+      "errors": 0,
+      "warnings": [
+        "publisher-missing"
+      ]
+    },
+    {
+      "file": "dudok-architectuur-centrum/locaties/collection.json",
+      "members": 56,
+      "errors": 0,
+      "warnings": [
+        "publisher-missing"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "entries": [
+        "https://migration.invalid/org/collectie-hilversum/source.json"
+      ],
+      "collections": 1,
+      "members": 742,
+      "mapMembers": 726,
+      "failures": 0,
+      "conflicts": 0,
+      "requests": 2
+    },
+    {
+      "entries": [
+        "https://migration.invalid/org/dudok-architectuur-centrum/source.json"
+      ],
+      "collections": 1,
+      "members": 56,
+      "mapMembers": 0,
+      "failures": 0,
+      "conflicts": 0,
+      "requests": 2
+    },
+    {
+      "entries": [
+        "https://migration.invalid/org/collectie-hilversum/source.json",
+        "https://migration.invalid/org/dudok-architectuur-centrum/source.json"
+      ],
+      "collections": 2,
+      "members": 798,
+      "mapMembers": 726,
+      "failures": 0,
+      "conflicts": 0,
+      "requests": 4
+    }
+  ],
+  "uniqueMemberAndImageIds": 1596,
+  "orderPreserved": true,
+  "relativeReferencesResolved": true,
+  "limitations": [
+    "No hosted CORS/media availability test",
+    "No image decoding",
+    "Uncertain dates preserved without exact temporal projection",
+    "No application registration change"
+  ],
+  "originalTreeVerification": {
+    "status": "PASS",
+    "files": 1195,
+    "method": "Pre/post SHA-256 equality and identical complete relative-path set"
+  }
+}

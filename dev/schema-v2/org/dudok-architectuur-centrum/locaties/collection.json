@@ -1,0 +1,3064 @@
+{
+  "@context": "https://opencollections.org/schema/collection/2.0/context.jsonld",
+  "@id": "https://htm-data.example/id/collections/dudok-architectuur-centrum/locaties",
+  "@type": "Collection",
+  "name": "HTM Dudok Architectuur Centrum - Locaties",
+  "hasPart": [
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/1a4cc00a-c9b6-4539-b4b3-b412ea6f0d35",
+      "@type": "CreativeWork",
+      "name": "Wandelmeent",
+      "description": "De Wandelmeent is een plan voor Centraal Wonen uit 1976. Het groen speelt een belangrijke rol in de wijk.",
+      "identifier": "1a4cc00a-c9b6-4539-b4b3-b412ea6f0d35",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/hilversumse-meent/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/hilversumse-meent/"
+      },
+      "temporalCoverage": "1976",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Wandelmeent",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Wandelmeent"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/1a4cc00a-c9b6-4539-b4b3-b412ea6f0d35/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/meent-1.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/meent-1.jpg",
+        "caption": "Wandelmeent"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "wandelmeent"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Wandelmeent\", \"label\": \"Wandelmeent\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "architectenbureau Leo de Jonge, Dorst, Lubeek de Bruijn, De Groot en partners."
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1976\", \"label\": \"1976\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Wandelmeent"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/673961ee-b737-4be3-8931-cdff8aefbcce",
+      "@type": "CreativeWork",
+      "name": "Van Reesbank",
+      "description": "Deze bank werd in 1932 ontworpen door H.A. van Anrooij. Opdrachtgever was de International of Good Templars, een organisatie tegen drankmisbruik, ter nagedachtenis van prof. dr. J. van Rees (1854-1928).",
+      "identifier": "673961ee-b737-4be3-8931-cdff8aefbcce",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/van-reesbank/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/van-reesbank/"
+      },
+      "temporalCoverage": "1932",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Godelindeweg / Insulindelaan",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Godelindeweg / Insulindelaan"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/673961ee-b737-4be3-8931-cdff8aefbcce/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9926-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9926-1400x500.jpeg",
+        "caption": "Van Reesbank"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "van-reesbank"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Godelindeweg / Insulindelaan\", \"label\": \"Godelindeweg / Insulindelaan\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "H.A. van Anrooij"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1932\", \"label\": \"1932\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Van Reesbank"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/e5f40d54-ce6b-4df4-bd42-95763b86163b",
+      "@type": "CreativeWork",
+      "name": "Winkelwoonhuis",
+      "description": "Dit dubbele winkelwoonhuis is in opdracht van F. Renou gebouwd in 1908. De ontwerper is de architect A.J.W. Denekamp. In de beginjaren werden de panden gebruikt door een boekhandel en kruidenierszaak.",
+      "identifier": "e5f40d54-ce6b-4df4-bd42-95763b86163b",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelwoonhuizen-kerkstraat-90-92/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelwoonhuizen-kerkstraat-90-92/"
+      },
+      "temporalCoverage": "1908",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Kerkstraat, 90-92",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kerkstraat 90-92"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/e5f40d54-ce6b-4df4-bd42-95763b86163b/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9457-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9457-1400x500.jpeg",
+        "caption": "Winkelwoonhuis"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "winkelwoonhuis"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Kerkstraat\", \"houseNumber\": \"90-92\", \"label\": \"Kerkstraat, 90-92\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "A.J.W. Denekamp"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1908\", \"label\": \"1908\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Winkelwoonhuis"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/90a3712a-1971-4c56-a15a-7e48ca50da90",
+      "@type": "CreativeWork",
+      "name": "Villa Pampahoeve",
+      "description": "De houten villa Pampahoeve werd in 1911 als bouwpakket gekocht bij de fa. Boulton & Paul Ltd. in Norwich, Engeland. De bouwheer Frederik Smidt liet de villa bouwen door de plaatselijke aannemer G. Seppen.",
+      "identifier": "90a3712a-1971-4c56-a15a-7e48ca50da90",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampahoeve-1911/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampahoeve-1911/"
+      },
+      "temporalCoverage": "1911",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Loosdrechtse Bos, 7",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Loosdrechtse Bos 7"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/90a3712a-1971-4c56-a15a-7e48ca50da90/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4507-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4507-1400x500.jpg",
+        "caption": "Villa Pampahoeve"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-pampahoeve"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Loosdrechtse Bos\", \"houseNumber\": \"7\", \"label\": \"Loosdrechtse Bos, 7\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "fa. Boulton & Paul Ltd. in Norwich"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1911\", \"label\": \"1911\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Pampahoeve"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/c454b033-87c2-4452-85ed-9e56990e0ca8",
+      "@type": "CreativeWork",
+      "name": "Dubbelvilla",
+      "description": "Twee onder een kap uit 1958 die eruitziet als een riante villa",
+      "identifier": "c454b033-87c2-4452-85ed-9e56990e0ca8",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/dubbelvilla-s-gravelandseweg-125-127/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/dubbelvilla-s-gravelandseweg-125-127/"
+      },
+      "temporalCoverage": "1958",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 125-127",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 125-127"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/c454b033-87c2-4452-85ed-9e56990e0ca8/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9957-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_9957-1400x500.jpeg",
+        "caption": "Dubbelvilla"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "dubbelvilla"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"125-127\", \"label\": \"s-Gravelandseweg, 125-127\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "M. Breebaart"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1958\", \"label\": \"1958\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Dubbelvilla"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/eaef0d50-8cde-45e0-8d1b-32f76980a424",
+      "@type": "CreativeWork",
+      "name": "Winkelpand",
+      "description": "Dit vrijstaande winkelpand met bovenwoning is in 1924 gebouwd als meubelzaak. In de jaren twintig ontwikkelde de Noorderweg zich in hoog tempo tot een bedrijvig stukje Hilversum met diverse winkels en bedrijfspanden.",
+      "identifier": "eaef0d50-8cde-45e0-8d1b-32f76980a424",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand/"
+      },
+      "temporalCoverage": "1924",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Noorderweg, 42-42A",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Noorderweg 42-42A"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/eaef0d50-8cde-45e0-8d1b-32f76980a424/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_8660-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_8660-1400x500.jpeg",
+        "caption": "Winkelpand"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "winkelpand"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Noorderweg\", \"houseNumber\": \"42-42A\", \"label\": \"Noorderweg, 42-42A\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "D.A. van Zanten"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1924\", \"label\": \"1924\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Winkelpand"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/8caac737-c448-4c54-b04e-0f7f607f3ca1",
+      "@type": "CreativeWork",
+      "name": "School de Dubbeldekker",
+      "description": "in 1966 kwam een ‘dubbelschool’ tot stand, naar een ontwerp van gemeentearchitect ir. S. Joustra. Sjoerd Joustra was in 1954 de opvolger van Dudok als gemeentearchitect van Hilversum.",
+      "identifier": "8caac737-c448-4c54-b04e-0f7f607f3ca1",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-dubbeldekker/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-dubbeldekker/"
+      },
+      "temporalCoverage": "1966",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Oude Amersfoortseweg, 196",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Oude Amersfoortseweg 196"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/8caac737-c448-4c54-b04e-0f7f607f3ca1/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/de-dubbeldekker-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/de-dubbeldekker-1400x500.jpg",
+        "caption": "School de Dubbeldekker"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "school-de-dubbeldekker"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Oude Amersfoortseweg\", \"houseNumber\": \"196\", \"label\": \"Oude Amersfoortseweg, 196\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "ir.S. Joustra"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1966\", \"label\": \"1966\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "School de Dubbeldekker"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-008",
+      "@type": "CreativeWork",
+      "name": "Woonhuis",
+      "description": "Achter het eenvoudige ijzeren spijlenhek met gietijzeren kolommetjes staat terug gerooid, de kleurrijke villa in chaletstijl.",
+      "identifier": "item-008",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/peerlkamplaan-12-1890/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/peerlkamplaan-12-1890/"
+      },
+      "temporalCoverage": "omstreeks 1890",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Peerkamplaan, 12",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Peerkamplaan 12"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-008/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/peerlkamplaan12-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/peerlkamplaan12-1400x500.jpg",
+        "caption": "Woonhuis"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "woonhuis"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Peerkamplaan\", \"houseNumber\": \"12\", \"label\": \"Peerkamplaan, 12\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"omstreeks 1890\", \"label\": \"omstreeks 1890\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Woonhuis"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-009",
+      "@type": "CreativeWork",
+      "name": "Appartementengebouw",
+      "description": "Een appartementengebouw aan het Rosarium in de villawijk Boomberg op de plaats van een grote gepleisterde villa in de classicistische stijl, lijkt niet voor de hand liggend.",
+      "identifier": "item-009",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-bergweg/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-bergweg/"
+      },
+      "temporalCoverage": "1955",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Boomberglaan / bergweg",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Boomberglaan / bergweg"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-009/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4604-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4604-1400x500.jpg",
+        "caption": "Appartementengebouw"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "appartementengebouw"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Boomberglaan / bergweg\", \"label\": \"Boomberglaan / bergweg\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Architectenbureau D.C. Bonnet"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1955\", \"label\": \"1955\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Appartementengebouw"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-010",
+      "@type": "CreativeWork",
+      "name": "Vier wooningen",
+      "description": "In 1855 liet jonkheer Six van Jaglust dit pand met vier woningen bouwen, vermoedelijk naar eigen ontwerp.",
+      "identifier": "item-010",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-vier-wooningen-de-heihuisjes/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-vier-wooningen-de-heihuisjes/"
+      },
+      "temporalCoverage": "1855",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 184-190",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 184-190"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-010/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00016-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00016-1400x500.jpeg",
+        "caption": "Vier wooningen"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "vier-wooningen"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"184-190\", \"label\": \"s-Gravelandseweg, 184-190\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Jan Six"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1855\", \"label\": \"1855\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Vier wooningen"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-011",
+      "@type": "CreativeWork",
+      "name": "STER gebouw",
+      "description": "Als een van de eerste kantoren in het Laapersveldgebied werd in 1978 de nieuwbouw van de Stichting Ether Reclame (STER) in gebruik genomen.",
+      "identifier": "item-011",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/ster-gebouw/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/ster-gebouw/"
+      },
+      "temporalCoverage": "1978",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Laapersveld, 70",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Laapersveld 70"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-011/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Ster-gebouw-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Ster-gebouw-1400x500.jpg",
+        "caption": "STER gebouw"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "ster-gebouw"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Laapersveld\", \"houseNumber\": \"70\", \"label\": \"Laapersveld, 70\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Architektenburo Falkenburg en Mulders"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1978\", \"label\": \"1978\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "STER gebouw"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-012",
+      "@type": "CreativeWork",
+      "name": "Begraafplaats Bosdrift",
+      "description": "Op 15 oktober 1890 werd de ‘Nieuwe Algemeene Begraafplaats’, gelegen aan de Bosdrift 12 geopend. De begraafplaats werd in landschapsstijl aangelegd naar een ontwerp van de befaamde tuinarchitect Leonard Antonij Springer",
+      "identifier": "item-012",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/begraafplaats-bosdrift/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/begraafplaats-bosdrift/"
+      },
+      "temporalCoverage": "1890",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bosdrift, 12",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bosdrift 12"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-012/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/omd-22-8-4721-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/omd-22-8-4721-1400x500.jpg",
+        "caption": "Begraafplaats Bosdrift"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "begraafplaats-bosdrift"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bosdrift\", \"houseNumber\": \"12\", \"label\": \"Bosdrift, 12\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Piet Andriessen (gebouw)"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1890\", \"label\": \"1890\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Begraafplaats Bosdrift"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-013",
+      "@type": "CreativeWork",
+      "name": "Watertoren",
+      "description": "De watertoren werd in 1893 op het hoogste punt van de Trompenberg gebouwd.",
+      "identifier": "item-013",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/watertoren-1893-compagnie-generale-des-conduites-deau/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/watertoren-1893-compagnie-generale-des-conduites-deau/"
+      },
+      "temporalCoverage": "1893",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Jacobus Pennweg, 16",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Jacobus Pennweg 16"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-013/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/watertoren-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/watertoren-1400x500.jpg",
+        "caption": "Watertoren"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "watertoren"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Jacobus Pennweg\", \"houseNumber\": \"16\", \"label\": \"Jacobus Pennweg, 16\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Compagnie Générale des Conduites d’Eau"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1893\", \"label\": \"1893\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Watertoren"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-014",
+      "@type": "CreativeWork",
+      "name": "Muziekpaviljoen",
+      "description": "In opdracht van de na de Tweede Wereldoorlog opgerichte Nederlandse Radio Unie ontwierp architect Piet Elling een muziekbibliotheek en fonotheek in de stijl van Het Nieuwe Bouwen",
+      "identifier": "item-014",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/muziekpaviljoen/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/muziekpaviljoen/"
+      },
+      "temporalCoverage": "1965",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Sumatralaan, 45",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Sumatralaan 45"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-014/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/muziekpaviljoen-1-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/muziekpaviljoen-1-1400x500.jpg",
+        "caption": "Muziekpaviljoen"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "muziekpaviljoen"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Sumatralaan\", \"houseNumber\": \"45\", \"label\": \"Sumatralaan, 45\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Piet Elling"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1965\", \"label\": \"1965\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Muziekpaviljoen"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-015",
+      "@type": "CreativeWork",
+      "name": "Tolhuis",
+      "description": "Het tolhuis is van eenvoudige, neoclassicistische architectuur.",
+      "identifier": "item-015",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tolhuis/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tolhuis/"
+      },
+      "temporalCoverage": "19e eeuw",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Soestdijkerstraatweg, 2",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Soestdijkerstraatweg 2"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-015/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4413-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4413-1400x500.jpg",
+        "caption": "Tolhuis"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "tolhuis"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Soestdijkerstraatweg\", \"houseNumber\": \"2\", \"label\": \"Soestdijkerstraatweg, 2\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"19e eeuw\", \"label\": \"19e eeuw\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Tolhuis"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-016",
+      "@type": "CreativeWork",
+      "name": "Tesselschadekerk",
+      "description": "De protestantse kerk met markante toren aan de Tesselschadelaan is in 1927 gebouwd in opdracht van de Nederlandse Protestantenbond",
+      "identifier": "item-016",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tesselschadekerk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tesselschadekerk/"
+      },
+      "temporalCoverage": "1927",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Tesselschadelaan, 17",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Tesselschadelaan 17"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-016/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4518-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4518-1400x500.jpg",
+        "caption": "Tesselschadekerk"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "tesselschadekerk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Tesselschadelaan\", \"houseNumber\": \"17\", \"label\": \"Tesselschadelaan, 17\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "B.H. Bakker en H. Bunders"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1927\", \"label\": \"1927\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Tesselschadekerk"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-017",
+      "@type": "CreativeWork",
+      "name": "Spoorerfgoed",
+      "description": "Toen het oude stationsgebouw in 1990 werd afgebroken bleef de overkapping van het tweede perron uit 1892 in tact.",
+      "identifier": "item-017",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/overkapping-perron-stationsgebouw/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/overkapping-perron-stationsgebouw/"
+      },
+      "temporalCoverage": "1892",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Stationsplein, 7",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Stationsplein 7"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-017/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4586-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4586-1400x500.jpg",
+        "caption": "Spoorerfgoed"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "spoorerfgoed"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Stationsplein\", \"houseNumber\": \"7\", \"label\": \"Stationsplein, 7\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "firma D.A. Schretlen en Co."
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1892\", \"label\": \"1892\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Spoorerfgoed"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-018",
+      "@type": "CreativeWork",
+      "name": "Villa Henriette",
+      "description": "Jan ter Meulen bewoonde tot 1914 gedurende de zomermaanden de villa, genoemd naar zijn vrouw Henriëtte",
+      "identifier": "item-018",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/henriette-1896-1906-a-l-en-j-g-van-gendt-e-verschuyl/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/henriette-1896-1906-a-l-en-j-g-van-gendt-e-verschuyl/"
+      },
+      "temporalCoverage": "1896",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Schuttersweg, 8",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Schuttersweg 8"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-018/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/henriette-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/henriette-1400x500.jpg",
+        "caption": "Villa Henriette"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-henriette"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Schuttersweg\", \"houseNumber\": \"8\", \"label\": \"Schuttersweg, 8\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "A.K. en J.G. van Gendt"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1896\", \"label\": \"1896\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Henriette"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-019",
+      "@type": "CreativeWork",
+      "name": "Winkelpand Oldenhof",
+      "description": "Gesitueerd op een prominente plek aan de rand van de binnenstad, is het in 1950 gebouwd naar ontwerp van S.G. Barenbrug (1892-1987).",
+      "identifier": "item-019",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand-oldenhof-warenhuis-wortelboer/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand-oldenhof-warenhuis-wortelboer/"
+      },
+      "temporalCoverage": "1950",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 8",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 8"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-019/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_5124-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_5124-1400x500.jpeg",
+        "caption": "Winkelpand Oldenhof"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "winkelpand-oldenhof"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"8\", \"label\": \"s-Gravelandseweg, 8\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "S.G. Barenbrug"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1950\", \"label\": \"1950\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Winkelpand Oldenhof"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-020",
+      "@type": "CreativeWork",
+      "name": "Padvindershuisje",
+      "description": "Het verenigingsgebouw van de padvinders is gebouwd in de stijl van de Amsterdamse School.",
+      "identifier": "item-020",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/padvindershuisje/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/padvindershuisje/"
+      },
+      "temporalCoverage": "1921",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Schuttersweg, 31",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Schuttersweg 31"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-020/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4252-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4252-1400x500.jpg",
+        "caption": "Padvindershuisje"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "padvindershuisje"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Schuttersweg\", \"houseNumber\": \"31\", \"label\": \"Schuttersweg, 31\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Co van Laren"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1921\", \"label\": \"1921\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Padvindershuisje"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-021",
+      "@type": "CreativeWork",
+      "name": "Kiosk bij de Kei",
+      "description": "De kiosk werd voor koopman Gaasbeek ontworpen door de architecten B.H. en C.M. Bakker",
+      "identifier": "item-021",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kiosk-bij-de-kei/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kiosk-bij-de-kei/"
+      },
+      "temporalCoverage": "1931",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 8B",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 8B"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-021/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4601-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4601-1400x500.jpg",
+        "caption": "Kiosk bij de Kei"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "kiosk-bij-de-kei"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"8B\", \"label\": \"s-Gravelandseweg, 8B\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "B.H. en C.M. Bakker"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1931\", \"label\": \"1931\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Kiosk bij de Kei"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-022",
+      "@type": "CreativeWork",
+      "name": "Winkelcomplex",
+      "description": "Op de hoek met de Minister Hartsenlaan is in de periode 1912-1914 een zeldzaam neobarok complex van vijf winkelwoonhuizen gebouwd.",
+      "identifier": "item-022",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/s-gravelandseweg-46-46e-minister-hartsenlaan-2-1912-1914-c-de-groot-jzn/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/s-gravelandseweg-46-46e-minister-hartsenlaan-2-1912-1914-c-de-groot-jzn/"
+      },
+      "temporalCoverage": "1914",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 46-46E",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 46-46E"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-022/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4240-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4240-1400x500.jpg",
+        "caption": "Winkelcomplex"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "winkelcomplex"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"46-46E\", \"label\": \"s-Gravelandseweg, 46-46E\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "C. de Groot JZN"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1914\", \"label\": \"1914\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Winkelcomplex"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-023",
+      "@type": "CreativeWork",
+      "name": "Werf35",
+      "description": "Aan de Mussenstraat, langs de spoorlijn Amsterdam-Amersfoort, ligt een ruim voormalig fabrieksterrein dat nu Werf35 bevat.",
+      "identifier": "item-023",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/pleisterfabriek-gemeentewerf-werf35/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/pleisterfabriek-gemeentewerf-werf35/"
+      },
+      "temporalCoverage": "1916/1929/2020",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Mussenstraat, 9-21",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Mussenstraat 9-21"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-023/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/werf35-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/werf35-1400x500.jpg",
+        "caption": "Werf35"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "werf35"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Mussenstraat\", \"houseNumber\": \"9-21\", \"label\": \"Mussenstraat, 9-21\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1916/1929/2020\", \"label\": \"1916/1929/2020\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Werf35"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-024",
+      "@type": "CreativeWork",
+      "name": "Dependance ATC",
+      "description": "Het werd in 1991 gebouwd als kantoorgebouw voor de Woningbouwvereniging van Erfgooiers (tegenwoordig De Alliantie)",
+      "identifier": "item-024",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-kantoorgebouw-laapersveld-13/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-kantoorgebouw-laapersveld-13/"
+      },
+      "temporalCoverage": "1991",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Laapersveld, 13",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Laapersveld 13"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-024/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Laapersveld-13-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Laapersveld-13-1400x500.jpg",
+        "caption": "Dependance ATC"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "dependance-atc"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Laapersveld\", \"houseNumber\": \"13\", \"label\": \"Laapersveld, 13\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "architectenbureau Alberts & Van Huut"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1991\", \"label\": \"1991\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Dependance ATC"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-025",
+      "@type": "CreativeWork",
+      "name": "Villa Elwin",
+      "description": "Villa Elwin is een forse villa gebouwd in een voor de bouwtijd karakteristieke Overgangsstijl.",
+      "identifier": "item-025",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-elwin/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-elwin/"
+      },
+      "temporalCoverage": "1902",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bothalaan, 1",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bothalaan 1"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-025/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Bothalaan-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Bothalaan-1400x500.jpg",
+        "caption": "Villa Elwin"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-elwin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bothalaan\", \"houseNumber\": \"1\", \"label\": \"Bothalaan, 1\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Willem Langhout"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1902\", \"label\": \"1902\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Elwin"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-026",
+      "@type": "CreativeWork",
+      "name": "Rosarium",
+      "description": "Vanaf 1916 werd het Rosarium gedurende de gehele dag voor het publiek opengesteld",
+      "identifier": "item-026",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/rosarium-1914-k-rysdorp-d-f-tersteeg/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/rosarium-1914-k-rysdorp-d-f-tersteeg/"
+      },
+      "temporalCoverage": "1914",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bergweg, 11",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bergweg 11"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-026/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4227-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4227-1400x500.jpg",
+        "caption": "Rosarium"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "rosarium"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bergweg\", \"houseNumber\": \"11\", \"label\": \"Bergweg, 11\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "K. Rysdorp / D.F. Tersteeg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1914\", \"label\": \"1914\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Rosarium"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-027",
+      "@type": "CreativeWork",
+      "name": "Woonhuis",
+      "description": "Deze panden in de villawijk Boomberg vallen op door hun afwijkende type en bouwstijl.",
+      "identifier": "item-027",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/burgemeester-gulcherlaan-34-36/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/burgemeester-gulcherlaan-34-36/"
+      },
+      "temporalCoverage": "1934",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Burgemeester Gulcherlaan, 34-36",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Burgemeester Gulcherlaan 34-36"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-027/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4605-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4605-1400x500.jpg",
+        "caption": "Woonhuis"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "woonhuis"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Burgemeester Gulcherlaan\", \"houseNumber\": \"34-36\", \"label\": \"Burgemeester Gulcherlaan, 34-36\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "E.G. Middag"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1934\", \"label\": \"1934\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Woonhuis"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-028",
+      "@type": "CreativeWork",
+      "name": "Buen Retiro",
+      "description": "villa Buen Retiro in neorenaissancestijl, gebouwd in 1875 naar het ontwerp van de Amsterdamse architect I. Gosschalk.",
+      "identifier": "item-028",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/buen-retiro-1875-i-gosschalk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/buen-retiro-1875-i-gosschalk/"
+      },
+      "temporalCoverage": "1875",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Trompenbergerwerg, 6",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Trompenbergerwerg 6"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-028/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4378-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4378-1400x500.jpg",
+        "caption": "Buen Retiro"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "buen-retiro"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Trompenbergerwerg\", \"houseNumber\": \"6\", \"label\": \"Trompenbergerwerg, 6\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "I. Gosschalk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1875\", \"label\": \"1875\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Buen Retiro"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-029",
+      "@type": "CreativeWork",
+      "name": "Albertus Perkstraat",
+      "description": "De vrijstaande villa in de villawijk Boomberg werd in 1895 gebouwd naar het ontwerp van bouwkundige J. de Groot een eclectische bouwtrant.",
+      "identifier": "item-029",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/albertus-perkstraat-59-1895-j-de-groot/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/albertus-perkstraat-59-1895-j-de-groot/"
+      },
+      "temporalCoverage": "1895",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Albertus Perkstraat, 59",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Albertus Perkstraat 59"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-029/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/albertus-perkstraat59-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/albertus-perkstraat59-1400x500.jpg",
+        "caption": "Albertus Perkstraat"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "albertus-perkstraat"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Albertus Perkstraat\", \"houseNumber\": \"59\", \"label\": \"Albertus Perkstraat, 59\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "J. de Groot"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1895\", \"label\": \"1895\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Albertus Perkstraat"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-030",
+      "@type": "CreativeWork",
+      "name": "Regenboogkerk",
+      "description": "in 2000-2001 werd de protestantse Regenboogkerk gebouwd, naar een ontwerp van het Architectenbureau Van Berkel en Bos (het tegenwoordige UN Studio).",
+      "identifier": "item-030",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/regenboogkerk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/regenboogkerk/"
+      },
+      "temporalCoverage": "2001",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Nassaulaan, 22",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Nassaulaan 22"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-030/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/regenboogkerk-1-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/regenboogkerk-1-1400x500.jpg",
+        "caption": "Regenboogkerk"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "regenboogkerk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Nassaulaan\", \"houseNumber\": \"22\", \"label\": \"Nassaulaan, 22\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Architectenbureau UN Studio (Ben van Berkel en Caroline Bos)"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"2001\", \"label\": \"2001\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Regenboogkerk"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-031",
+      "@type": "CreativeWork",
+      "name": "Woningen Geert Grootelaan",
+      "description": "In 1968 kreeg het architectenbureau Hartman & Eylers opdracht tot het bouwen van 228 woningen en 101 autoboxen aan de Erasmuslaan en de Geert Grootelaan in de nieuwe wijk Kerkelanden.",
+      "identifier": "item-031",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/woningen-aan-de-geert-grootelaan/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/woningen-aan-de-geert-grootelaan/"
+      },
+      "temporalCoverage": "1968",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Geert Grootelaan",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Geert Grootelaan"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-031/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Geert-Grootelaan-woningen-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Geert-Grootelaan-woningen-1400x500.jpg",
+        "caption": "Woningen Geert Grootelaan"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "woningen-geert-grootelaan"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Geert Grootelaan\", \"label\": \"Geert Grootelaan\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Architectenbureau Hartman & Eylers"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1968\", \"label\": \"1968\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Woningen Geert Grootelaan"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-032",
+      "@type": "CreativeWork",
+      "name": "Emma apotheek",
+      "description": "De Emma-apotheek, gebouwd voor dr. R. Feenstra, is een zeldzaam voorbeeld van de Haagse School.",
+      "identifier": "item-032",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/emma-apotheek/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/emma-apotheek/"
+      },
+      "temporalCoverage": "1921",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Emmastraat, 26",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Emmastraat 26"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-032/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4533-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4533-1400x500.jpg",
+        "caption": "Emma apotheek"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "emma-apotheek"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Emmastraat\", \"houseNumber\": \"26\", \"label\": \"Emmastraat, 26\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Th. Rueter en H.F. Symons"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1921\", \"label\": \"1921\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Emma apotheek"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-033",
+      "@type": "CreativeWork",
+      "name": "Villa Industria",
+      "description": "in de jaren 2004-2016 verscheen een geheel nieuwe woonwijk met de naam Villa Industria.",
+      "identifier": "item-033",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-industria/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-industria/"
+      },
+      "temporalCoverage": "2016",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Gashouder",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Gashouder"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-033/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/villa-industria-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/villa-industria-1400x500.jpg",
+        "caption": "Villa Industria"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-industria"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Gashouder\", \"label\": \"Gashouder\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Mecanoo Architecten"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"2016\", \"label\": \"2016\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Industria"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-034",
+      "@type": "CreativeWork",
+      "name": "KNP gebouw",
+      "description": "Het kantoorgebouw aan de Bonairelaan 4-6 is in 1990 ontworpen door de wereldberoemde Amerikaanse architect Richard Meier (1934) in opdracht van de Koninklijke Nederlandse Papierfabriek (KNP), die er in 1992 zijn hoofdkantoor in vestigde.",
+      "identifier": "item-034",
+      "abstract": "Het kantoorgebouw aan de Bonairelaan 4-6 is in 1990 ontworpen door de wereldberoemde Amerikaanse architect Richard Meier (1934) in opdracht van de Koninklijke Nederlandse Papierfabriek (KNP), die er in 1992 zijn hoofdkan",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kantoorgebouw-bonairelaan-4-6/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kantoorgebouw-bonairelaan-4-6/"
+      },
+      "temporalCoverage": "1992",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bonairelaan, 4-6",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bonairelaan 4-6"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-034/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/2019-08-26-15.48.11-1-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/2019-08-26-15.48.11-1-1400x500.jpg",
+        "caption": "KNP gebouw"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "knp-gebouw"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bonairelaan\", \"houseNumber\": \"4-6\", \"label\": \"Bonairelaan, 4-6\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Richard Meier"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1992\", \"label\": \"1992\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "KNP gebouw"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-035",
+      "@type": "CreativeWork",
+      "name": "Palace residence",
+      "description": "In 1974 verrees een modern appartementengebouw met 73 luxe woningen aan een belangrijke kruising van de ringweg voor doorgaand verkeer.",
+      "identifier": "item-035",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/palace-residence/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/palace-residence/"
+      },
+      "temporalCoverage": "1974",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 86",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 86"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-035/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Palace-Residence-1-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Palace-Residence-1-1400x500.jpg",
+        "caption": "Palace residence"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "palace-residence"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"86\", \"label\": \"s-Gravelandseweg, 86\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Robert Magnee"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1974\", \"label\": \"1974\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Palace residence"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-036",
+      "@type": "CreativeWork",
+      "name": "Melkfabriek",
+      "description": "In 1955 begon in opdracht van de Verenigde Gooise Melkbedrijven (VGM) de bouw van een hypermoderne zuivelfabriek aan de Larenseweg.",
+      "identifier": "item-036",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-melkfabriek/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-melkfabriek/"
+      },
+      "temporalCoverage": "1957",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Larenseweg, 32",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Larenseweg 32"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-036/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/melkfabriek-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/melkfabriek-1400x500.jpg",
+        "caption": "Melkfabriek"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "melkfabriek"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Larenseweg\", \"houseNumber\": \"32\", \"label\": \"Larenseweg, 32\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Marinus Breebaart en technisch bureau Martens en Kramer"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1957\", \"label\": \"1957\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Melkfabriek"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-037",
+      "@type": "CreativeWork",
+      "name": "Emmauskerk",
+      "description": "In 1969 werd de rooms-katholieke kerk van de nieuw opgerichte parochie St. Jan Evangelist in de westelijke uitbreidingswijk Kerkelanden gewijd.",
+      "identifier": "item-037",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/emmauskerk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/emmauskerk/"
+      },
+      "temporalCoverage": "1969",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Kerkelandenlaan, 5",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Kerkelandenlaan 5"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-037/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/emmauskerk-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/emmauskerk-1400x500.jpg",
+        "caption": "Emmauskerk"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "emmauskerk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Kerkelandenlaan\", \"houseNumber\": \"5\", \"label\": \"Kerkelandenlaan, 5\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Antoon van Kranendonk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1969\", \"label\": \"1969\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Emmauskerk"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-038",
+      "@type": "CreativeWork",
+      "name": "H Park",
+      "description": "Een aansprekende verwijzing naar de bloeiende industriële periode van Hilversum staat aan de Oude Amersfoortseweg 121-123.",
+      "identifier": "item-038",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/nivea-fabrieken-h-park/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/nivea-fabrieken-h-park/"
+      },
+      "temporalCoverage": "1951/1981/2020",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Oude Amersfoortseweg, 121-123",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Oude Amersfoortseweg 121-123"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-038/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/H-park-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/H-park-1400x500.jpg",
+        "caption": "H Park"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "h-park"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Oude Amersfoortseweg\", \"houseNumber\": \"121-123\", \"label\": \"Oude Amersfoortseweg, 121-123\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "E.G. Middag / J. van Wilsum / ZZDP Architect"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1951/1981/2020\", \"label\": \"1951/1981/2020\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "H Park"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-039",
+      "@type": "CreativeWork",
+      "name": "Costerustuin",
+      "description": "Als enige tuin in Nederland hanteert de Costerustuin het zogenaamde Eichlersysteem, waarbij verwante plantenfamilies worden gerangschikt in veertig orden.",
+      "identifier": "item-039",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-costerustuin/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/de-costerustuin/"
+      },
+      "temporalCoverage": "1930",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Zonnelaan, 4-Z",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Zonnelaan 4-Z"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-039/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Costerustuin-3-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Costerustuin-3-1400x500.jpg",
+        "caption": "Costerustuin"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "costerustuin"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Zonnelaan\", \"houseNumber\": \"4-Z\", \"label\": \"Zonnelaan, 4-Z\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1930\", \"label\": \"1930\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Costerustuin"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-040",
+      "@type": "CreativeWork",
+      "name": "Vm magazijn Wybertjesfabriek",
+      "description": "magazijn annex expeditiegebouw van wat bekend stond als de Wybertjesfabriek",
+      "identifier": "item-040",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/magazijn-expeditiegebouw-wybertjesfabriek/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/magazijn-expeditiegebouw-wybertjesfabriek/"
+      },
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Larenseweg, 132",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Larenseweg 132"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-040/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/wybertjesfabriek-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/wybertjesfabriek-1400x500.jpg",
+        "caption": "Vm magazijn Wybertjesfabriek"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "vm-magazijn-wybertjesfabriek"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Larenseweg\", \"houseNumber\": \"132\", \"label\": \"Larenseweg, 132\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "S.G. Barenbrug"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Vm magazijn Wybertjesfabriek"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-041",
+      "@type": "CreativeWork",
+      "name": "Villa Pampedia",
+      "description": "Het bestuur van de Stichting R.K. Vak- en Huishoudschool voor Meisjes gaf in 1921 opdracht tot het oprichten van een schoolgebouw met conciërgewoning aan de Larenseweg 28a.",
+      "identifier": "item-041",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampedia/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampedia/"
+      },
+      "temporalCoverage": "1921",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Larenseweg, 28A",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Larenseweg 28A"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-041/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/villa-pampedia-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/villa-pampedia-1400x500.jpg",
+        "caption": "Villa Pampedia"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-pampedia"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Larenseweg\", \"houseNumber\": \"28A\", \"label\": \"Larenseweg, 28A\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "H.J. van der Heijden"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1921\", \"label\": \"1921\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Pampedia"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-042",
+      "@type": "CreativeWork",
+      "name": "Flatgebouw Larenseweg",
+      "description": "Een typisch voorbeeld van de bouwstijl uit de jaren zeventig. De flat bestaat uit twee haaks op elkaar staande vleugels die verbonden zijn door een trappenhuis met liftschacht. Op de begane grond bevindt zich een op de rotonde gerichte ruime lage uitbouw.",
+      "identifier": "item-042",
+      "abstract": "Een typisch voorbeeld van de bouwstijl uit de jaren zeventig. De flat bestaat uit twee haaks op elkaar staande vleugels die verbonden zijn door een trappenhuis met liftschacht. Op de begane grond bevindt zich een op de r",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/flatgebouw-larenseweg-157/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/flatgebouw-larenseweg-157/"
+      },
+      "temporalCoverage": "1977",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Larenseweg, 157",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Larenseweg 157"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-042/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Larenseweg-157-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Larenseweg-157-1400x500.jpg",
+        "caption": "Flatgebouw Larenseweg"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "flatgebouw-larenseweg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Larenseweg\", \"houseNumber\": \"157\", \"label\": \"Larenseweg, 157\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Architectenbureau Zanstra, De Clerq Zubli, Lammertsma & Partner."
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1977\", \"label\": \"1977\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Flatgebouw Larenseweg"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-043",
+      "@type": "CreativeWork",
+      "name": "Villa Hoogerheide",
+      "description": "Deze voorname villa is gebouwd in een periode dat Berlage een groot aantal villa’s bouwde. Naar Engels voorbeeld fungeert het trappenhuis als de spil van de opbouw van de villa. De keuze om gevels te pleisteren zou ingegeven kunnen zijn door de kwaliteit van de bakstenen. Vanuit de Jugendstil-villa van Berlage aan de rand van de Trompenberg had men vroeger uitzicht over bouwland.",
+      "identifier": "item-043",
+      "abstract": "Deze voorname villa is gebouwd in een periode dat Berlage een groot aantal villa’s bouwde. Naar Engels voorbeeld fungeert het trappenhuis als de spil van de opbouw van de villa. De keuze om gevels te pleisteren zou ingeg",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/zonneheuvel-villa-hubrecht-ceintuurbaan-2-1896-h-p-berlage/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/zonneheuvel-villa-hubrecht-ceintuurbaan-2-1896-h-p-berlage/"
+      },
+      "temporalCoverage": "1896",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Ceintuurbaan, 2",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Ceintuurbaan 2"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-043/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Zonneheuvel-Ceintuurbaan2-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Zonneheuvel-Ceintuurbaan2-1400x500.jpg",
+        "caption": "Villa Hoogerheide"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-hoogerheide"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Ceintuurbaan\", \"houseNumber\": \"2\", \"label\": \"Ceintuurbaan, 2\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "H.P. Berlage"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1896\", \"label\": \"1896\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Hoogerheide"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-044",
+      "@type": "CreativeWork",
+      "name": "VM Lutherse Kerk",
+      "description": "Om 1922 werd een perceel grond aan de Bergweg gekocht en aan architect Dullaart de opdracht gegeven een kerkgebouw te ontwerpen.",
+      "identifier": "item-044",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/lutherse-kerk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/lutherse-kerk/"
+      },
+      "temporalCoverage": "1923",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bergweg, 6",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bergweg 6"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-044/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4614-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4614-1400x500.jpg",
+        "caption": "VM Lutherse Kerk"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "vm-lutherse-kerk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bergweg\", \"houseNumber\": \"6\", \"label\": \"Bergweg, 6\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "J. Dullaart"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1923\", \"label\": \"1923\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "VM Lutherse Kerk"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-045",
+      "@type": "CreativeWork",
+      "name": "Huis met de rododendrons",
+      "description": "In november 1854 kocht de Amsterdamse Isabella Christina Charlotta van Otterlo een perceel grond aan de ‘s-Gravelandseweg van Albertus Perk en in mei het jaar daarop nog een stukje gemeentegrond erbij voor de bouw van een woning.",
+      "identifier": "item-045",
+      "abstract": "In november 1854 kocht de Amsterdamse Isabella Christina Charlotta van Otterlo een perceel grond aan de ‘s-Gravelandseweg van Albertus Perk en in mei het jaar daarop nog een stukje gemeentegrond erbij voor de bouw van ee",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/het-huis-met-de-rododendrons/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/het-huis-met-de-rododendrons/"
+      },
+      "temporalCoverage": "1855",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 41",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 41"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-045/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00003-1-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00003-1-1400x500.jpeg",
+        "caption": "Huis met de rododendrons"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "huis-met-de-rododendrons"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"41\", \"label\": \"s-Gravelandseweg, 41\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1855\", \"label\": \"1855\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Huis met de rododendrons"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-046",
+      "@type": "CreativeWork",
+      "name": "Fabrikeurswoning aan de Groest",
+      "description": "In het centrum van Hilversum, aan de Groest 104-106, staat deze monumentale fabrikeurswoning met neorenaissance kenmerken uit de tweede helft van de negentiende eeuw. De woning was ooit het hoofdgebouw van de tapijtfabriek van de firma Bijlard.",
+      "identifier": "item-046",
+      "abstract": "In het centrum van Hilversum, aan de Groest 104-106, staat deze monumentale fabrikeurswoning met neorenaissance kenmerken uit de tweede helft van de negentiende eeuw. De woning was ooit het hoofdgebouw van de tapijtfabri",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/groest-104-106-19e-eeuw/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/groest-104-106-19e-eeuw/"
+      },
+      "temporalCoverage": "19e eeuw",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Groest, 104",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Groest 104"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-046/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/groest-104-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/groest-104-1400x500.jpg",
+        "caption": "Fabrikeurswoning aan de Groest"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "fabrikeurswoning-aan-de-groest"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Groest\", \"houseNumber\": \"104\", \"label\": \"Groest, 104\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"19e eeuw\", \"label\": \"19e eeuw\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Fabrikeurswoning aan de Groest"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-047",
+      "@type": "CreativeWork",
+      "name": "Beethovenlaan 29",
+      "description": "Dit buitengewoon gaaf bewaard gebleven buitenwoonhuis in de Engelse landhuisstijl staat aan een karakteristieke laan in het Kannesheuvelpark met monumentale laanbomen en een reeks buitengewone huizen.",
+      "identifier": "item-047",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/beethovenlaan-29-1910/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/beethovenlaan-29-1910/"
+      },
+      "temporalCoverage": "1910",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Beethovenlaan, 29",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Beethovenlaan 29"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-047/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Beethovenlaan29-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Beethovenlaan29-1400x500.jpg",
+        "caption": "Beethovenlaan 29"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "beethovenlaan-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Beethovenlaan\", \"houseNumber\": \"29\", \"label\": \"Beethovenlaan, 29\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "K.P.C. de Bazel"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1910\", \"label\": \"1910\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Beethovenlaan 29"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-048",
+      "@type": "CreativeWork",
+      "name": "Kerkgebouw Apostolisch Genootschap",
+      "description": "Het ontwerp van het kerkgebouw (Plaats van Samenkomst) van het Apostolisch Genootschap aan de La Rivièrestraat in Hilversum is een exemplarisch voorbeeld van een kerkontwerp uit het begin van de Post 65-periode.",
+      "identifier": "item-048",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kerk-van-apostolisch-genootschap/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/kerk-van-apostolisch-genootschap/"
+      },
+      "temporalCoverage": "1969/1970",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "La Rivierestraat, 9",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "La Rivierestraat 9"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-048/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/kerk-apostolisch-genoorschap-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/kerk-apostolisch-genoorschap-1400x500.jpg",
+        "caption": "Kerkgebouw Apostolisch Genootschap"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "kerkgebouw-apostolisch-genootschap"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"La Rivierestraat\", \"houseNumber\": \"9\", \"label\": \"La Rivierestraat, 9\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "M.E. Hartman en N. Eylers"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1969-1970\", \"label\": \"1969-1970\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Kerkgebouw Apostolisch Genootschap"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-049",
+      "@type": "CreativeWork",
+      "name": "Woningen Boomberglaan",
+      "description": "In de zakelijke expressionistische bouwtrant bouwde architect B.H. Bakker een serie van drie woonhuizen op de hoek van de Boomberglaan en de ‘s-Gravelandseweg.",
+      "identifier": "item-049",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-77-81/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-77-81/"
+      },
+      "temporalCoverage": "1935",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Boomberglaan / bergweg, 77-81",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Boomberglaan / bergweg 77-81"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-049/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4609-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4609-1400x500.jpg",
+        "caption": "Woningen Boomberglaan"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "woningen-boomberglaan"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Boomberglaan / bergweg\", \"houseNumber\": \"77-81\", \"label\": \"Boomberglaan / bergweg, 77-81\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "B.H. en C.M. bakker"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1935\", \"label\": \"1935\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Woningen Boomberglaan"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-050",
+      "@type": "CreativeWork",
+      "name": "Villa Renata",
+      "description": "De villa aan de ‘s-Gravelandseweg 131A, gebouwd in 1934, is een exemplarisch voorbeeld van een groot landhuis gebouwd in de stijl van architect J.W. Hanrath (1867-1932).",
+      "identifier": "item-050",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-renata/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-renata/"
+      },
+      "temporalCoverage": "1934",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "s-Gravelandseweg, 131A",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "s-Gravelandseweg 131A"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-050/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00006-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/image00006-1400x500.jpeg",
+        "caption": "Villa Renata"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-renata"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"s-Gravelandseweg\", \"houseNumber\": \"131A\", \"label\": \"s-Gravelandseweg, 131A\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "P.H.M. Briet"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1934\", \"label\": \"1934\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Renata"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-051",
+      "@type": "CreativeWork",
+      "name": "Tramstation Gooische Stoomtram",
+      "description": "Aan de Oostzijde van de grote spoorwegovergang staat het voormalige tramstation, gebouwd voor de Gooische Stoomtram.",
+      "identifier": "item-051",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tramsation-gooische-stoomtram-1901/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/tramsation-gooische-stoomtram-1901/"
+      },
+      "temporalCoverage": "1901",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Larenseweg, 1",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Larenseweg 1"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-051/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4708-1-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_4708-1-1400x500.jpg",
+        "caption": "Tramstation Gooische Stoomtram"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "tramstation-gooische-stoomtram"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Larenseweg\", \"houseNumber\": \"1\", \"label\": \"Larenseweg, 1\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "C.J. Kruisweg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1901\", \"label\": \"1901\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Tramstation Gooische Stoomtram"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-052",
+      "@type": "CreativeWork",
+      "name": "Tribune Gemeentelijk Sportpark",
+      "description": "De sporttribune van het in 1919 aangelegde Gemeentelijk Sportpark aan de Soestdijkerstraatweg is de oudste houten sporttribune van Nederland.",
+      "identifier": "item-052",
+      "url": "https://www.dudokarchitectuurcentrum.nl/werken-dudok/tribune-sportpark/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/werken-dudok/tribune-sportpark/"
+      },
+      "temporalCoverage": "1919",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Arenapark, 103",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Arenapark 103"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-052/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Tribune_Arena_2408-1536x768.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Tribune_Arena_2408-1536x768.jpg",
+        "caption": "Tribune Gemeentelijk Sportpark"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "tribune-gemeentelijk-sportpark"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Arenapark\", \"houseNumber\": \"103\", \"label\": \"Arenapark, 103\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "W.M. Dudok"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1919\", \"label\": \"1919\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Tribune Gemeentelijk Sportpark"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-053",
+      "@type": "CreativeWork",
+      "name": "Villa Billeke",
+      "description": "Michiel de Klerk bouwde in de stijl van de Amsterdamse School dit woonhuis met een symmetrische diamantvormige plattegrond",
+      "identifier": "item-053",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/billike-1915-m-de-klerk/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/billike-1915-m-de-klerk/"
+      },
+      "temporalCoverage": "1915",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Van Lenneplaan, 37",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Van Lenneplaan 37"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-053/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Billeke-Van-Lenneplaan37-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Billeke-Van-Lenneplaan37-1400x500.jpg",
+        "caption": "Villa Billeke"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "villa-billeke"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Van Lenneplaan\", \"houseNumber\": \"37\", \"label\": \"Van Lenneplaan, 37\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Michel de Klerk"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1915\", \"label\": \"1915\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Villa Billeke"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-054",
+      "@type": "CreativeWork",
+      "name": "Comenius College",
+      "description": "Het schoolgebouw werd ontworpen door architect E.C. Falkenburg, die zeer actief was in Hilversum in de naoorlogse jaren en veel woningen, landhuizen en woningcomplexen heeft nagelaten.",
+      "identifier": "item-054",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/comeniuscollege/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/comeniuscollege/"
+      },
+      "temporalCoverage": "1967/1969",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Bisonlaan, 1",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Bisonlaan 1"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-054/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Comenius-College-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Comenius-College-1400x500.jpg",
+        "caption": "Comenius College"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "comenius-college"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Bisonlaan\", \"houseNumber\": \"1\", \"label\": \"Bisonlaan, 1\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "E.C. Falkenburg"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1967-1969\", \"label\": \"1967-1969\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Comenius College"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-055",
+      "@type": "CreativeWork",
+      "name": "Vm. Diamantslijperij De Volharding",
+      "description": "Het gebouw aan de Liebergerweg 3 is weinig opvallend en duidelijk door de tijd aangetast. Toch staat dit pand voor een belangrijke periode in de Hilversumse geschiedenis: die van de diamantindustrie.",
+      "identifier": "item-055",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-diamantslijperij-de-volharding/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-diamantslijperij-de-volharding/"
+      },
+      "temporalCoverage": "1906",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Liebergerweg, 3",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Liebergerweg 3"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-055/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_3861-1400x500.jpeg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/IMG_3861-1400x500.jpeg",
+        "caption": "Vm. Diamantslijperij De Volharding"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "vm-diamantslijperij-de-volharding"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Liebergerweg\", \"houseNumber\": \"3\", \"label\": \"Liebergerweg, 3\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "K. Schilder"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1906\", \"label\": \"1906\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Vm. Diamantslijperij De Volharding"
+        }
+      ]
+    },
+    {
+      "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-056",
+      "@type": "CreativeWork",
+      "name": "Neuweg 27-29",
+      "description": "De galerijflat aan de Neuweg is in 1974 ontworpen door architect R.M.H. Magnée (1915-2002) in een\r\nvoor de bouwtijd kenmerkende stijl.",
+      "identifier": "item-056",
+      "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/flatwoningen-neuweg-27-29/",
+      "isBasedOn": {
+        "@type": "CreativeWork",
+        "url": "https://www.dudokarchitectuurcentrum.nl/andere-werken/flatwoningen-neuweg-27-29/"
+      },
+      "temporalCoverage": "1974/1975",
+      "contentLocation": {
+        "@type": "Place",
+        "name": "Neuweg, 27-29",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Neuweg 27-29"
+        }
+      },
+      "image": {
+        "@id": "https://htm-data.example/id/resources/dudok-architectuur-centrum/locaties/item-056/image",
+        "@type": "ImageObject",
+        "contentUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Neuweg-27-1400x500.jpg",
+        "thumbnailUrl": "https://www.dudokarchitectuurcentrum.nl/wp-content/uploads/Neuweg-27-1400x500.jpg",
+        "caption": "Neuweg 27-29"
+      },
+      "additionalProperty": [
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.slug",
+          "value": "neuweg-27-29"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.location",
+          "value": "{\"street\": \"Neuweg\", \"houseNumber\": \"27-29\", \"label\": \"Neuweg, 27-29\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.creator",
+          "value": "Robert Magnee"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.date",
+          "value": "{\"end\": \"1974-1975\", \"label\": \"1974-1975\"}"
+        },
+        {
+          "@type": "PropertyValue",
+          "propertyID": "legacy.media.alt",
+          "value": "Neuweg 27-29"
+        }
+      ]
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "legacy.collectionMetadata",
+      "value": "{\"id\": \"dudok-architectuur-centrum-locaties\", \"type\": \"collection\", \"title\": \"HTM Dudok Architectuur Centrum - Locaties\", \"meta\": {\"sourceFile\": \"20250819 HTM Dudok Architectuur Centrum - Locaties.csv\", \"itemCount\": 56}}"
+    }
+  ]
+}

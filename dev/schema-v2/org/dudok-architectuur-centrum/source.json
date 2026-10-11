@@ -1,0 +1,26 @@
+{
+  "@context": "https://opencollections.org/schema/source/2.0/context.jsonld",
+  "@id": "https://htm-data.example/id/sources/dudok-architectuur-centrum",
+  "@type": "DataCatalog",
+  "name": "Dudok Architectuur Centrum",
+  "hasPart": [
+    {
+      "@id": "https://htm-data.example/id/collections/dudok-architectuur-centrum/locaties",
+      "@type": "Collection",
+      "name": "HTM Dudok Architectuur Centrum - Locaties",
+      "url": "./locaties/collection.json"
+    }
+  ],
+  "additionalProperty": [
+    {
+      "@type": "PropertyValue",
+      "propertyID": "legacy.sourceMetadata",
+      "value": "{\"id\": \"\", \"organizationName\": \"Dudok Architectuur Centrum\", \"placeName\": \"Hilversum\", \"countryName\": \"The Netherlands\", \"countryCode\": \"NL\", \"title\": \"Dudok Architectuur Centrum\"}"
+    },
+    {
+      "@type": "PropertyValue",
+      "propertyID": "legacy.collectionReference",
+      "value": "[{\"id\": \"locaties\", \"manifest\": \"locaties/collection.json\"}]"
+    }
+  ]
+}

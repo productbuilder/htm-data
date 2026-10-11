@@ -1,0 +1,67 @@
+HTM schema-v2 migration report
+2026-10-11; local data migration only. No publication or application registration changes.
+
+ORIGINALS
+All 1195 files under dev/org retain identical SHA-256 bytes and paths.
+Four original document hashes:
+collectie-hilversum/source.json  48fdda7161a2832fc5be7a6a20620c81e0106bb3369bcf8928cbed707a94aa68
+collectie-hilversum/prenten/collection.json  94de13da8003ddab3ca1929d7822dc17b66d427af76b3c89d5d593432e02bdad
+dudok-architectuur-centrum/source.json  f715edf79b2f7b0556af88c75007cd4a3beddaa9f9fea64dfe0ba029c4886b73
+dudok-architectuur-centrum/locaties/collection.json  e2e7fa1142cc5c088d4d3c9e5cf8e6999e961ad981caf38817f2f012457cafc8
+
+IDENTITY
+Reserved non-deployed namespace: https://htm-data.example/id/
+Sources/Collections use stable organization/collection keys. Member IDs use collection-scoped original IDs, percent-encoded as path components, never title recomputation or media URLs.
+identity-map.json contains all 802 Source/Collection/member mappings in original order.
+Seven existing UUID-shaped Dudok IDs retain their complete values as namespace suffixes.
+Related ImageObjects use member semantic ID + /image. Shared image delivery does not merge resources.
+This is a local qualification namespace, not a working resolver or hosting claim. Preserve IDs once adopted; later public namespace changes require an explicit recorded identity transition.
+
+COUNTS AND FOCUSED VALIDATION
+Prenten: 742 inline members, 726 drawable point members, 16 without coordinates.
+Dudok: 56 inline members, all list-visible, 0 drawable point members.
+Combined real v2 reader: 798 members; 0 retrieval/validation failures; 0 identity conflicts; original order retained.
+Source-to-Collection relative URLs resolve in two fetches per Source; four combined.
+Validation uses the actual current loadCollectionSet/parseDocument with a bounded filesystem-backed HTTP response adapter. No legacy parser, hosted server or broad repo validation.
+Only publisher-missing warnings: publisher roles/identities were not guessed. See validation.json.
+
+SEMANTIC DECISIONS AND PRESERVATION
+Prenten member = described heritage/work resource typed CreativeWork, not Photograph or Item. ImageObject is related through image.
+Dudok member = descriptive architectural record typed CreativeWork, with contentLocation Place; legacy architect names are preserved without attributing authorship of the record.
+Preserve names/descriptions exactly; keywords preserve tags; creator names on Prenten retain spelling without invented Person/Organization type.
+schema.org PropertyValue/additionalProperty preserves labelled legacy evidence, not a new OC vocabulary.
+Preserve Prenten priref and object_number identifiers separately; the two 402035 records stay distinct.
+Dudok slugs/address labels and alt text retained; five differing summaries use abstract. Source webpages remain url/isBasedOn retrieval references.
+Empty licence remains unknown; no licence assigned or inherited by media. Legacy attribution categories are preserved as catalogue evidence, not legal credit.
+Source place/country/organization labels retained as legacy metadata; no publisher address or ownership role inferred.
+migration-evidence.json retains all four original public JSON documents verbatim in parsed value form; original bytes remain untouched and hashed. It is migration support evidence, not a runtime input or publisher authority.
+
+TEMPORAL
+273 member records require temporal review or have no dates; exact records/evidence are in migration-evidence.json issues.temporalReview.
+Prenten uses CSV-separated bounds, precision and production.period. Unambiguous equal bounds map to dateCreated; safe ranges map to temporalCoverage without fabricated day precision.
+Circa/before/after/depicted or otherwise unsupported evidence remains labelled text with original fields; it is intentionally not forced into exact date filtering.
+Legacy date strings remain recorded. Mixed/reversed bounds are not silently repaired.
+Dudok ambiguous labels are unchanged; three simple year ranges use slash intervals and retain their original date objects. Multi-date labels remain text.
+No photo creation date is inferred from the work/record historical date.
+
+SPATIAL
+Existing JSON points retained; three CSV-backed missing points recovered with priref and lexical evidence recorded in issues.recoveredCoordinates.
+No geocoding or invented Dudok coordinates. The out-of-Hilversum point remains intact.
+All 72 members without points are listed in issues.missingCoordinates.
+
+MEDIA
+24 case corrections (13 content URLs, 11 thumbnail URLs) match exact local filenames; from/to URLs recorded.
+112 unresolved reference occurrences (56 content, 56 thumbnail) retained without substitution.
+Two GitHub repository names and shared 402035 media retained; no remote URL availability claim.
+No image files copied. Unreferenced full images 270437.jpg, 290419.05.jpg, 290790.1.jpg, 290881.1.jpg were not substituted.
+
+INTERNAL/OMITTED EVIDENCE
+The seven confidentiality-flagged record references are listed without copying their CSV-only free-field contents.
+Internal location.normal, acquisition fields, free_field contents and editorial fields remain solely in the untouched CSV. No internal CSV record was copied wholesale.
+Other CSV-only dimensions/material/technique/alternative catalogue fields were not automatically mapped; omission names/counts are recorded in issues.omittedCsvFields. These are preserved by the original CSV hash, not silently discarded from the source.
+Existing public JSON fields remain in migration evidence even when no safe public v2 property was selected.
+Keep identity-map.json, migration-evidence.json, validation.json and this report as migration evidence; only org/... documents are proposed reader inputs. No automatic publication of evidence.
+
+STOP BOUNDARY
+Data qualification passed. Browse/TimeMap/default/demo registration unchanged.
+No deployment, publication, upload, commit or push. Hosted CORS, media availability, image decoding and UI performance were not tested.
