@@ -1,0 +1,138 @@
+DAC v2 coordinate import and TimeMap registration review
+Date: 2026-11-16
+
+SOURCE
+https://docs.google.com/spreadsheets/d/19HsJb3GJB0Pkgg2f3JIS2stPW1GESDr7QHz5oVCePss/edit?gid=715881257
+Tab: Locaties; first two header rows skipped; A ID, B title, K source URL, M latitude, N longitude.
+68 data rows. CSV export retrieved directly from Google Sheets.
+SHA-256 of retrieved CSV: b447be941f10d6e52ee22110774c28c01e4258f4c826c2f0f56280d02f00dbd3
+
+MATCHING
+56/56 existing members matched one-to-one by exact source URL, corroborated by identical isBasedOn URL and image URL.
+0 missing collection matches; 0 duplicate source URLs; 0 ambiguous matches.
+0 identifier matches: 7 nonempty Sheet IDs differ from the existing IDs; 61 Sheet IDs are empty. No duplicate nonempty Sheet IDs. Existing IDs preserved.
+55 titles agree after trimming. Neuweg 27-29 is titled Appartementengebouw in the Sheet; exact URL, image, address and description identify the same record. Existing title preserved.
+12 additional Sheet records have no collection match and were not added.
+
+DATA CHANGE
+Only contentLocation.geo was added to each of the 56 members, typed GeoCoordinates with numeric latitude and longitude.
+Decimal commas converted to JSON numbers without rounding. All latitude/longitude pairs finite and within [-90,90]/[-180,180].
+All existing values, IDs, order and text bytes retained. All 1195 files under dev/org remain byte-identical to the pre-edit snapshot.
+56 valid coordinate pairs represent 47 distinct points. Shared points are copied from the source, not deduplicated or corrected; geographic accuracy has not been independently surveyed.
+
+VALIDATION
+PASS: current backend Collection 2.0 and Source 2.0 JSON Schemas, Ajv draft 2020-12 with URI format checking.
+Schema owner: pb-backend-monorepo/src/tenants/opencollections/governance/architecture/schema/v2/. Spatial profile explicitly supports contentLocation > Place > geo > GeoCoordinates.
+PASS: actual lib-collections public loadCollectionSet/parseDocument, filesystem-backed HTTP response adapter, 2 requests, 56 results, 0 failures, 0 identity conflicts.
+PASS: all 56 GeoJSON Point features have coordinates [longitude, latitude] exactly matching the Sheet values.
+PASS: actual app-vwr-timemap createCollectionSession reaches ready and returns 56 map features without active filters.
+Reader semantic validation is bounded-profile validation, not full JSON-LD/RDF conformance.
+Existing warnings: missing publisher on Source and Collection; unsupported temporal strings on Woonhuis, Tolhuis, Werf35, H Park, Fabrikeurswoning aan de Groest. No coordinate errors.
+Focused existing test run: 29 passed, 2 failed. All 6 TimeMap collection-session tests passed.
+Pre-existing fixture provenance failure: bundled example bytes use CRLF; converting to LF in memory matches the recorded source and collection hashes. Files were not changed.
+Contract test cannot run under Node because its shared helper imports a browser dependency requiring window. No frontend fixes or browser runner changes were made.
+PASS: git diff --check for the modified collection.
+
+TIMEMAP REGISTRATION
+Canonical current app: pb-frontend-monorepo/src/tenants/opencollections/apps/viewers/app-vwr-timemap (@pb/oc-app-vwr-timemap), app.contract.json status current.
+Default registration owner: src/tenants/opencollections/libs/lib-registry/src/registry.json.
+standalone.config.js selects registry layer 01M5WJNQ84T3K5HE8EN1T9PN4D; config.js declares that layer.
+loadRegistry reads its sibling registry.json. registration-viewer passes embeddedSourceCatalog to the shared Browse session. loadCollectionSet follows explicit Source hasPart Collection URL references; it does not crawl repositories or fetch semantic IDs.
+DAC registration ID: hilversum-dudok-v2-local; sourceType: source.json; already v2, not legacy v1.
+https://dev.productbuilder.cloud/tenants/opencollections/data/hilversum-v2/5651536e7802bc56343172d91d5e6389ba8bc28d7f9214019824cf60d44b5724/org/dudok-architectuur-centrum/source.json
+Read-only HTTPS check of this registered Source and its Collection: 2 requests, 56 members, 0 map features, 0 failures. The pinned published dataset has no DAC points.
+cnt-collections retains an older compatibility registry, not the owner for future default changes. Some older hosted configurations select that registry via registrationUrl.
+No live browser activation or hosted application pin was independently verified. The status above establishes current local canonical composition and the remote data referenced by its registry.
+
+CONCRETE FOLLOW-UP PROPOSAL (NOT EXECUTED)
+1. Publish the updated v2 Source/Collection closure under a new immutable data version after separate authorization. Preserve semantic IDs and the relative Source-to-Collection URL; do not overwrite the existing 5651536e... version.
+2. Update only the existing hilversum-dudok-v2-local sourceUrl in lib-registry/src/registry.json to that verified new Source URL. Do not add a duplicate entry or edit the cnt-collections compatibility snapshot.
+3. Qualify HTTPS/CORS, Source/Collection resolution and 56 point features; then publish the new registry layer and update the intended TimeMap release pin through the existing release process, subject to authorization.
+4. If the actual hosted target still uses a legacy registrationUrl configuration, explicitly migrate it to the canonical registry layer through that target configuration/release process.
+5. Verify in the target UI with temporal/spatial/source filters cleared. All 56 features are available unfiltered, but share 47 point positions; filters and clustering can change visible marker counts.
+No frontend/backend changes, commits, pushes, publication or deployment performed. Historical migration evidence left unchanged.
+
+GOVERNANCE AVAILABILITY
+No AGENTS.md exists in htm-data or its ancestor directories inspected. README and existing migration evidence were read.
+The frontend directory lacks root AGENTS.md and Git metadata; ai/README.md and its governance links were inspected, along with the available dist/context-pack/AGENTS.md snapshot (not asserted to be current root authority).
+Backend AGENTS.md, canonical governance and relevant v2 contracts were read to establish schema ownership.
+
+MATCHED RECORDS (existing collection order)
+Sheet row | Existing identifier | Existing title | Latitude | Longitude | Source URL
+3 | 1a4cc00a-c9b6-4539-b4b3-b412ea6f0d35 | Wandelmeent | 52.26953449 | 5.13787435 | https://www.dudokarchitectuurcentrum.nl/andere-werken/hilversumse-meent/
+4 | 673961ee-b737-4be3-8931-cdff8aefbcce | Van Reesbank | 52.23401 | 5.173825 | https://www.dudokarchitectuurcentrum.nl/andere-werken/van-reesbank/
+5 | e5f40d54-ce6b-4df4-bd42-95763b86163b | Winkelwoonhuis | 52.225089 | 5.173066 | https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelwoonhuizen-kerkstraat-90-92/
+6 | 90a3712a-1971-4c56-a15a-7e48ca50da90 | Villa Pampahoeve | 52.202942 | 5.151908 | https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampahoeve-1911/
+7 | c454b033-87c2-4452-85ed-9e56990e0ca8 | Dubbelvilla | 52.2356734 | 5.1482394 | https://www.dudokarchitectuurcentrum.nl/andere-werken/dubbelvilla-s-gravelandseweg-125-127/
+8 | eaef0d50-8cde-45e0-8d1b-32f76980a424 | Winkelpand | 52.228362 | 5.180533 | https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand/
+9 | 8caac737-c448-4c54-b04e-0f7f607f3ca1 | School de Dubbeldekker | 52.2208 | 5.189623 | https://www.dudokarchitectuurcentrum.nl/andere-werken/de-dubbeldekker/
+10 | item-008 | Woonhuis | 52.22506995 | 5.16772208 | https://www.dudokarchitectuurcentrum.nl/andere-werken/peerlkamplaan-12-1890/
+11 | item-009 | Appartementengebouw | 52.22320086 | 5.16524079 | https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-bergweg/
+12 | item-010 | Vier wooningen | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/de-vier-wooningen-de-heihuisjes/
+13 | item-011 | STER gebouw | 52.21315372 | 5.1843222 | https://www.dudokarchitectuurcentrum.nl/andere-werken/ster-gebouw/
+14 | item-012 | Begraafplaats Bosdrift | 52.218062 | 5.166979 | https://www.dudokarchitectuurcentrum.nl/andere-werken/begraafplaats-bosdrift/
+15 | item-013 | Watertoren | 52.23463 | 5.164177 | https://www.dudokarchitectuurcentrum.nl/andere-werken/watertoren-1893-compagnie-generale-des-conduites-deau/
+16 | item-014 | Muziekpaviljoen | 52.23226269 | 5.17445475 | https://www.dudokarchitectuurcentrum.nl/andere-werken/muziekpaviljoen/
+17 | item-015 | Tolhuis | 52.21757435 | 5.18392457 | https://www.dudokarchitectuurcentrum.nl/andere-werken/tolhuis/
+18 | item-016 | Tesselschadekerk | 52.229308 | 5.174338 | https://www.dudokarchitectuurcentrum.nl/andere-werken/tesselschadekerk/
+19 | item-017 | Spoorerfgoed | 52.227039 | 5.180687 | https://www.dudokarchitectuurcentrum.nl/andere-werken/overkapping-perron-stationsgebouw/
+20 | item-018 | Villa Henriette | 52.22428228 | 5.15521329 | https://www.dudokarchitectuurcentrum.nl/andere-werken/henriette-1896-1906-a-l-en-j-g-van-gendt-e-verschuyl/
+21 | item-019 | Winkelpand Oldenhof | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/winkelpand-oldenhof-warenhuis-wortelboer/
+22 | item-020 | Padvindershuisje | 52.22428228 | 5.15521329 | https://www.dudokarchitectuurcentrum.nl/andere-werken/padvindershuisje/
+23 | item-021 | Kiosk bij de Kei | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/kiosk-bij-de-kei/
+24 | item-022 | Winkelcomplex | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/s-gravelandseweg-46-46e-minister-hartsenlaan-2-1912-1914-c-de-groot-jzn/
+25 | item-023 | Werf35 | 52.22060221 | 5.19763757 | https://www.dudokarchitectuurcentrum.nl/andere-werken/pleisterfabriek-gemeentewerf-werf35/
+26 | item-024 | Dependance ATC | 52.21315372 | 5.1843222 | https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-kantoorgebouw-laapersveld-13/
+27 | item-025 | Villa Elwin | 52.23191779 | 5.16505093 | https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-elwin/
+28 | item-026 | Rosarium | 52.22450413 | 5.16478805 | https://www.dudokarchitectuurcentrum.nl/andere-werken/rosarium-1914-k-rysdorp-d-f-tersteeg/
+29 | item-027 | Woonhuis | 52.22571478 | 5.16260178 | https://www.dudokarchitectuurcentrum.nl/andere-werken/burgemeester-gulcherlaan-34-36/
+30 | item-028 | Buen Retiro | 52.23210359 | 5.16142445 | https://www.dudokarchitectuurcentrum.nl/andere-werken/buen-retiro-1875-i-gosschalk/
+31 | item-029 | Albertus Perkstraat | 52.226111 | 5.170232 | https://www.dudokarchitectuurcentrum.nl/andere-werken/albertus-perkstraat-59-1895-j-de-groot/
+32 | item-030 | Regenboogkerk | 52.22097391 | 5.17872333 | https://www.dudokarchitectuurcentrum.nl/andere-werken/regenboogkerk/
+33 | item-031 | Woningen Geert Grootelaan | 52.21648133 | 5.13362376 | https://www.dudokarchitectuurcentrum.nl/andere-werken/woningen-aan-de-geert-grootelaan/
+34 | item-032 | Emma apotheek | 52.2223 | 5.180695 | https://www.dudokarchitectuurcentrum.nl/andere-werken/emma-apotheek/
+35 | item-033 | Villa Industria | 52.22621545 | 5.19182845 | https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-industria/
+36 | item-034 | KNP gebouw | 52.20820777 | 5.1960936 | https://www.dudokarchitectuurcentrum.nl/andere-werken/kantoorgebouw-bonairelaan-4-6/
+37 | item-035 | Palace residence | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/palace-residence/
+38 | item-036 | Melkfabriek | 52.229548 | 5.186147 | https://www.dudokarchitectuurcentrum.nl/andere-werken/de-melkfabriek/
+39 | item-037 | Emmauskerk | 52.21683736 | 5.14689539 | https://www.dudokarchitectuurcentrum.nl/andere-werken/emmauskerk/
+40 | item-038 | H Park | 52.219983 | 5.191248 | https://www.dudokarchitectuurcentrum.nl/andere-werken/nivea-fabrieken-h-park/
+41 | item-039 | Costerustuin | 52.22741237 | 5.16110741 | https://www.dudokarchitectuurcentrum.nl/andere-werken/de-costerustuin/
+42 | item-040 | Vm magazijn Wybertjesfabriek | 52.234427 | 5.192512 | https://www.dudokarchitectuurcentrum.nl/andere-werken/magazijn-expeditiegebouw-wybertjesfabriek/
+43 | item-041 | Villa Pampedia | 52.228337 | 5.184771 | https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-pampedia/
+44 | item-042 | Flatgebouw Larenseweg | 52.233939 | 5.191878 | https://www.dudokarchitectuurcentrum.nl/andere-werken/flatgebouw-larenseweg-157/
+45 | item-043 | Villa Hoogerheide | 52.23523155 | 5.16497132 | https://www.dudokarchitectuurcentrum.nl/andere-werken/zonneheuvel-villa-hubrecht-ceintuurbaan-2-1896-h-p-berlage/
+46 | item-044 | VM Lutherse Kerk | 52.22450413 | 5.16478805 | https://www.dudokarchitectuurcentrum.nl/andere-werken/lutherse-kerk/
+47 | item-045 | Huis met de rododendrons | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/het-huis-met-de-rododendrons/
+48 | item-046 | Fabrikeurswoning aan de Groest | 52.22496715 | 5.17636842 | https://www.dudokarchitectuurcentrum.nl/andere-werken/groest-104-106-19e-eeuw/
+49 | item-047 | Beethovenlaan 29 | 52.23488044 | 5.15922563 | https://www.dudokarchitectuurcentrum.nl/andere-werken/beethovenlaan-29-1910/
+50 | item-048 | Kerkgebouw Apostolisch Genootschap | 52.24104256 | 5.17450932 | https://www.dudokarchitectuurcentrum.nl/andere-werken/kerk-van-apostolisch-genootschap/
+51 | item-049 | Woningen Boomberglaan | 52.224516 | 5.165557 | https://www.dudokarchitectuurcentrum.nl/andere-werken/boomberglaan-77-81/
+52 | item-050 | Villa Renata | 52.224527 | 5.171726 | https://www.dudokarchitectuurcentrum.nl/andere-werken/villa-renata/
+53 | item-051 | Tramstation Gooische Stoomtram | 52.22776996 | 5.18291515 | https://www.dudokarchitectuurcentrum.nl/andere-werken/tramsation-gooische-stoomtram-1901/
+54 | item-052 | Tribune Gemeentelijk Sportpark | 52.21430278 | 5.19073889 | https://www.dudokarchitectuurcentrum.nl/werken-dudok/tribune-sportpark/
+55 | item-053 | Villa Billeke | 52.22679443 | 5.16416545 | https://www.dudokarchitectuurcentrum.nl/andere-werken/billike-1915-m-de-klerk/
+56 | item-054 | Comenius College | 52.235145 | 5.146776 | https://www.dudokarchitectuurcentrum.nl/andere-werken/comeniuscollege/
+57 | item-055 | Vm. Diamantslijperij De Volharding | 52.22231261 | 5.18774291 | https://www.dudokarchitectuurcentrum.nl/andere-werken/vm-diamantslijperij-de-volharding/
+58 | item-056 | Neuweg 27-29 | 52.221909 | 5.174476 | https://www.dudokarchitectuurcentrum.nl/andere-werken/flatwoningen-neuweg-27-29/
+
+UNMATCHED SHEET RECORDS
+Sheet row | Title | Source URL
+59 | Voormalige bewaarschool | https://www.dudokarchitectuurcentrum.nl/andere-werken/voormalige-bewaarschool/
+60 | Dienstbodenhuis | https://www.dudokarchitectuurcentrum.nl/andere-werken/dienstbodenhuis-de-koepel-1931-j-duiker/
+61 | Emmastraat 39-47 | https://www.dudokarchitectuurcentrum.nl/andere-werken/emmastraat-37-47-1903-j-m-cromwel/
+62 | Zuiderkerk | https://www.dudokarchitectuurcentrum.nl/andere-werken/zuiderkerk/
+63 | Albertus Perkstraat 48 | https://www.dudokarchitectuurcentrum.nl/andere-werken/albertus-perkstraat-48-1907-m-a-poel/
+64 | Adventkerk | https://www.dudokarchitectuurcentrum.nl/andere-werken/adventkerk/
+65 | Groest 136-138 | https://www.dudokarchitectuurcentrum.nl/dudok-architectuur-centrum-belicht-groest-136-138/
+66 | Oude Lindenheuvel | https://www.dudokarchitectuurcentrum.nl/andere-werken/peerlkamplaan-18-20-het-oude-lindenheuvel-1836-j-d-zocher-jr/
+67 | NOS/NPO gebouw | https://www.dudokarchitectuurcentrum.nl/dudok-architectuur-centrum-belicht-het-nos-npo-gebouw-op-media-park/
+68 | Grote Kerk | https://www.dudokarchitectuurcentrum.nl/andere-werken/grote-kerk/
+69 | Plan Leeuwenhoek | https://www.dudokarchitectuurcentrum.nl/andere-werken/plan-leeuwenhoek-goudriaanstraat-e-o/
+70 | s-Gravelandseweg 31 | https://www.dudokarchitectuurcentrum.nl/dudok-architectuur-centrum-belicht-s-gravelandseweg-27-31-en-33-35/
+
+SHARED COORDINATES
+52.224527, 5.171726: Vier wooningen; Winkelpand Oldenhof; Kiosk bij de Kei; Winkelcomplex; Palace residence; Huis met de rododendrons; Villa Renata
+52.21315372, 5.1843222: STER gebouw; Dependance ATC
+52.22428228, 5.15521329: Villa Henriette; Padvindershuisje
+52.22450413, 5.16478805: Rosarium; VM Lutherse Kerk
