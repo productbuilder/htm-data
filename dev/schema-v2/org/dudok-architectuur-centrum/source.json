@@ -7,7 +7,7 @@
     {
       "@id": "https://htm-data.example/id/collections/dudok-architectuur-centrum/locaties",
       "@type": "Collection",
-      "name": "HTM Dudok Architectuur Centrum - Locaties",
+      "name": "Locaties",
       "url": "./locaties/collection.json"
     }
   ],
